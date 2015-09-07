@@ -9,6 +9,6 @@ Mahasiwa mampu membuat aplikasi komputer desktop sederhana dengan menggunakan ba
 Mahasiwa mengenal cara membuat program aplikasi Arduino dengan bahasa C
 
 ### Pustaka
-1. Arduino, [References](https://www.arduino.cc/en/Reference/HomePage)
-2. Tutorialspoint, [Learning C](http://www.tutorialspoint.com/cprogramming/index.htm)
-3. Abdul Kadir, Algoritma dan Pemrograman Menggunakan C & C++, Andi Offset, Yogyakarta, 2012, [Beli Onine](http://andipublisher.com/produk-1012004492-algoritma-amp-pemrograman-menggunakan-c-.html)
+1. Tutorialspoint, [Learning C](http://www.tutorialspoint.com/cprogramming/index.htm)
+2. Abdul Kadir, Algoritma dan Pemrograman Menggunakan C & C++, Andi Offset, Yogyakarta, 2012, [Beli Onine](http://andipublisher.com/produk-1012004492-algoritma-amp-pemrograman-menggunakan-c-.html)
+3. Arduino, [References](https://www.arduino.cc/en/Reference/HomePage)
