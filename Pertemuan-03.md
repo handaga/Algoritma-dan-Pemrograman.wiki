@@ -115,8 +115,9 @@ Penyusunan algoritma dengan menggunakan pseudocode juga tidak ada standar yang b
 		masukan(panjang, lebar)
 		tampilkan( luas )
 
+10. Terdapat dua nilai logika yaitu, BENAR dan SALAH, nilai ini dihasilkan oleh perbandingan yang menggunakan tanda seperti  `<` (lebih kecil),  `<=` (lebih kecil atau sama dengan), `>` (lebih besar), `>=` (lebih besar atau sama dengan), `=` (sama dengan), `!=` (tidak sama dengan).  Selain itu, teradapat operator `DAN (&) `, `ATAU (|)`, dan `TIDAK (!)` yang dapat digunakan untuk membuat ekspresi yang menghasilkan nilai BENAR atau SALAH. Logika untuk operator DAN dan ATAU dapat dilihat pada tabel berikut: 
 
-
+	Tabel Operasi dengan DAN dan ATAU
 
 
 
