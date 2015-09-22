@@ -43,7 +43,7 @@ Penyusunan algoritma dengan menggunakan pseudocode juga tidak ada standar yang b
 			pernyataan-3
 		AKHIR-JIKA
 
-atau
+	atau ditulis dengan cara seperti berikut:
 
 		if (x>1) then 
 			pernyataan-1
