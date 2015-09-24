@@ -119,6 +119,26 @@ Penyusunan algoritma dengan menggunakan pseudocode juga tidak ada standar yang b
 
 	Tabel Operasi dengan DAN dan ATAU
 
+	| a     | b     | a DAN b  | a ATAU b |
+	| ----- | ----- | -------- | -------- |
+	| SALAH | SALAH | SALAH    | SALAH    |  
+	| BENAR | SALAH | SALAH    | BENAR    |  
+	| SALAH | BENAR | SALAH    | BENAR    |  
+	| BENAR | BENAR | BENAR    | BENAR    |  
+
+11.  Berikut adalah bentuk yang menyatakan model penulisan untuk menangani struktur seleksi (if-then), dalam contoh di bawah, _pernyataan-1_ hingga _pernyataan-2_ akan dijalankan hanya kalau kondisi bernilai BENAR. Jika kondisi bernilai SALAH, _pernyataan-a_ sampai _pernyataan-b_ yang akan dijalankan.
+
+		JIKA kondisi MAKA
+			pernyataan-1
+			…
+			pernyataan-2
+		SEBALIKNYA
+			pernyataan-a
+			…
+			pernyataan-b
+		AKHIR-JIKA
+
+
 
 
 
