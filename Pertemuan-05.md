@@ -301,13 +301,13 @@ Tabel berikut ini menunjukan semua simbol operator arithmetic yang terdapat dala
 
 Operator | Keterangan | Contoh
 --- | --- | ---
-**+** | Menambahkan antara dua operan (variabel atau literal) | `A + B` menghasilkan `30`
-**-** | Mengurangi operan pertama dengan operan kedua | `A - B` menghasilkan `-10`
+` + `  | Menambahkan antara dua operan (variabel atau literal) | `A + B` menghasilkan `30`
+` - ` | Mengurangi operan pertama dengan operan kedua | `A - B` menghasilkan `-10`
 ` * `| Perkalian antara dua operan | `A * B` menghasilkan `200`
-**/** | Membagi sebuah (operan sebelum simbol `/`) atau numerator dengan de-numerator (operan setelah simbol `/`) | `B / A` menghasilkan `2`
-**%** | Operator modulus, menghasilkan sisa hasil bagi dua operan  | `B % A`  menghasilkan `0`
-**++** | Opeartor increments menambah sebuah operan dengan angka satu | `A++` menghasilkan ` 11 `
-**--** | Operator decrement mengurangi sebuah operan dengan angka 1 | ` A-- ` menghasilkan ` 9 `
+` / ` | Membagi sebuah (operan sebelum simbol `/`) atau numerator dengan de-numerator (operan setelah simbol `/`) | `B / A` menghasilkan `2`
+` % ` | Operator modulus, menghasilkan sisa hasil bagi dua operan  | `B % A`  menghasilkan `0`
+` ++ ` | Opeartor increments menambah sebuah operan dengan angka satu | `A++` menghasilkan ` 11 `
+` -- ` | Operator decrement mengurangi sebuah operan dengan angka 1 | ` A-- ` menghasilkan ` 9 `
 
 Berikut adalah contoh kode program untuk membantu memahami semua operator arithmetic yang tersedia dalam bahasa C.
 
@@ -352,12 +352,12 @@ Tabel berikut ini berisi daftar semua operator Relational yang terdapat dalam ba
 
 Operator | Keterangan | Contoh
 --- | --- | --- 
-**==** | Membandingkan pakah kedua operan (Variabel atau literal) memiliki nilai yang sama  | `(A == B)` hasilnya ` false `.
-**!=** | Membandingkan apakah nilai kedua operan TIDAK SAMA | `(A != B)` hasilnya adalah ` true `.
-**>** | Membandingkan apakah operan kiri memiliki nilai lebih besar daripada operan kanan |  ` (A > B) ` hasilnya ` true `.
-**<** | Membandingkan apakah operan sebelah kiri memiliki nilai lebih kecil dibanding operan sebelah kanan |  ` (A < B) ` hasilnya adalah ` true `. 
-**>=** | Membandingkan apakah operan kiri LEBIH BESAR atau SAMA DENGAN operan kanan | ` (A >= B) ` hasilnya ` false `.
-**<=** | Membandignkan apakah operan kiri LEBIH KECIL atau SAMA DENGAN dibanding operan kanan | ` (A <= B) ` hasilnya adalah `true`.
+` == ` | Membandingkan pakah kedua operan (Variabel atau literal) memiliki nilai yang sama  | `(A == B)` hasilnya ` false `.
+` != ` | Membandingkan apakah nilai kedua operan TIDAK SAMA | `(A != B)` hasilnya adalah ` true `.
+` > ` | Membandingkan apakah operan kiri memiliki nilai lebih besar daripada operan kanan |  ` (A > B) ` hasilnya ` true `.
+` < ` | Membandingkan apakah operan sebelah kiri memiliki nilai lebih kecil dibanding operan sebelah kanan |  ` (A < B) ` hasilnya adalah ` true `. 
+` >= ` | Membandingkan apakah operan kiri LEBIH BESAR atau SAMA DENGAN operan kanan | ` (A >= B) ` hasilnya ` false `.
+` <= ` | Membandignkan apakah operan kiri LEBIH KECIL atau SAMA DENGAN dibanding operan kanan | ` (A <= B) ` hasilnya adalah `true`.
 
 Di bawah ini diberikan contoh program menggunakan operator relational (perbandingan) dan hasilnya
 
@@ -419,9 +419,9 @@ Berikut ini adalah tabel yang berisi daftar semua operator logical yang terdapat
 
 Operator | Keterangan | Contoh
 --- | --- | --- 
-**&&** | Memanggil operator AND (&). Jika kedua operan tidak sama dengan NOL akan menghasilkan nilai ` true ` | ` (A && B) ` menghasilkan ` false `.
-**`||`** | Memanggil operator OR ( `|` ). Jika ada salah satu operan tidak sama dengan nol akan menghasilkan ` true `  |  ` (A || B) ` hasilnya ` true `. 
-**!** | Memanggil operator NOT. Hasilnya merupakan kebalikan dari nilai binary yang terdapat di belakang operator | ` !(A && B) ` menghasilkan ` false `.
+` && ` | Memanggil operator AND (&). Jika kedua operan tidak sama dengan NOL akan menghasilkan nilai ` true ` | ` (A && B) ` menghasilkan ` false `.
+` || ` | Memanggil operator OR ( `|` ). Jika ada salah satu operan tidak sama dengan nol akan menghasilkan ` true `  |  ` (A || B) ` hasilnya ` true `. 
+` ! ` | Memanggil operator NOT. Hasilnya merupakan kebalikan dari nilai binary yang terdapat di belakang operator | ` !(A && B) ` menghasilkan ` false `.
 
 Berikut ini adalah contoh kode program dan hasilnya:
 
@@ -488,18 +488,18 @@ dengan menganggap bahwa variabel  ` A = 60 ` dan ` B = 9 `, maka dalam bentuk bi
 	A&B = 0000 1000
 	A|B = 0011 1101
 	A^B = 0011 0101
-	~A  = 1100 0011
+	~A  = 1100 0011
 
 Tabel berikut ini adalah daftar semua operator Bitwise dalam bahasa C. Pada kolom paling kanan dianggap bahwa ` A ` bernilai 60 dan ` B ` bernilai 13. Simbol untuk operasi ` OR ` adalah ` | `.
 
 Operator | Keterangan | Contoh 
 --- | --- | ---
-**&** | melakukan operasi AND | ` (A & B) ` menghasilkan ` 12 ` dalam biner ` 0000 1100 `
-**`|`** | Melakukan operasi OR. | ` (A|B) ` menghasilkan ` 61 ` dalam biner ` 0011 1101 `
-**^** | Melkaukan operasi XOR  | ` (A ^ B) ` menghasilkan ` 49 ` dalam biner ` 0011 0001 `
-**~** | Melkaukan operasi NOT  | ` (~A ) ` menghasilkan ` -61 ` dalam biner ` 1100 0011 `.
-**<<** | Melakukan operasi GESER / SHIFT ke kiri sebanyak angka yang ditunjukan oleh operan kanan  | ` A << 2 ` menghasilkan ` 240 ` dalam biner ` 1111 0000 `
-**>>** | Melakukan operasi GESER ke kanan sebanyak angka yang ditunjukan oleh operan kanan |  ` A >> 2 ` menghasilkan ` 15 ` dalam biner ` 0000 1111 `
+` & ` | melakukan operasi AND | ` (A & B) ` menghasilkan ` 12 ` dalam biner ` 0000 1100 `
+` | ` | Melakukan operasi OR. | ` (A|B) ` menghasilkan ` 61 ` dalam biner ` 0011 1101 `
+` ^ ` | Melkaukan operasi XOR  | ` (A ^ B) ` menghasilkan ` 49 ` dalam biner ` 0011 0001 `
+` ~ ` | Melkaukan operasi NOT  | ` (~A ) ` menghasilkan ` -61 ` dalam biner ` 1100 0011 `.
+` << ` | Melakukan operasi GESER / SHIFT ke kiri sebanyak angka yang ditunjukan oleh operan kanan  | ` A << 2 ` menghasilkan ` 240 ` dalam biner ` 1111 0000 `
+` >> ` | Melakukan operasi GESER ke kanan sebanyak angka yang ditunjukan oleh operan kanan |  ` A >> 2 ` menghasilkan ` 15 ` dalam biner ` 0000 1111 `
 
 Dibawah oini adalah contoh program dan hasilnya:
 
@@ -540,17 +540,17 @@ Tabel berikut berisi semua daftar operator assignment dalam bahasa C
 
 Operator | Keterangan | Example
 --- | --- | --- 
-**=** | Operator assigment sederhana, memasukan nilai ke variabel yang terletak di sebelah kiri operator | ` C = A + B ` menghasilkan nilai `A + B` disimpan dalam ` C `.
-**+=** | Menambahkan nilai operan kiri (variabel) dengan operan kanan, dan hasilnya disimpan pada operan kiri.  | ` C += A ` sama dengan operasi ` C = C + A `.
-**-=** | Mengurangi operan kiri dengan operan kanan, hasilknya diismpan dalam operan kiri | ` C -= A ` serupa dengan oeprasi ` C = C - A `.
+` = ` | Operator assigment sederhana, memasukan nilai ke variabel yang terletak di sebelah kiri operator | ` C = A + B ` menghasilkan nilai `A + B` disimpan dalam ` C `.
+` += ` | Menambahkan nilai operan kiri (variabel) dengan operan kanan, dan hasilnya disimpan pada operan kiri.  | ` C += A ` sama dengan operasi ` C = C + A `.
+` -= ` | Mengurangi operan kiri dengan operan kanan, hasilknya diismpan dalam operan kiri | ` C -= A ` serupa dengan oeprasi ` C = C - A `.
 ` *= ` | Mengalikan operan kiri dengan operan kanan, hasilnya disimpan dalam operan kiri,  | ` C *= A ` seruap dengan operasi ` C = C * A `
-**/=** | Membagi operan kiri dengan operan kanan, hasilnya disimpan dalam operan kiri | ` C /= A ` serupa dengan operasi ` C = C / A `.
-**%=** | Melakukan operasi modulus antara operan kiri dan operan kanan, hasilnya disimpan dalam operan kiri.  | ` C %= A ` serupa dengan operasi ` C = C % A `
-**<<=** | Melakukan operasi GESER bit terhadap operan kiri sebanyak operan kanan, hasilnya disimpan dalam operan kiri  | ` C <<= 2 ` serupa dengan operasi ` C = C << 2 ` 
-**>>=** | Melakukan operasi GESER kanan sebanyak operan kanan pada operan kiri, hasilnya disimpan dalam operan kiri,  | ` C >>= 2 ` serupa dengan operasi ` C = C >> 2 `
-**&=** | Melakukan operasi AND hasilnya disimpan di operan kiri  | ` C &= 2 ` serupa dengan operasi ` C = C & 2 `
-**^=** | MElakukan operasi XOR hasilnya disimpan dalam operan kiri  | ` C ^= 2 ` seruap dengan operasi ` C = C ^ 2 '
-**`|=`** | Melakukan operasi OR hasilnya disimpan dalam operan kiri. | ` C |= 2 ` serupa dengan ` C = C | 2 `
+` /= ` | Membagi operan kiri dengan operan kanan, hasilnya disimpan dalam operan kiri | ` C /= A ` serupa dengan operasi ` C = C / A `.
+` %= ` | Melakukan operasi modulus antara operan kiri dan operan kanan, hasilnya disimpan dalam operan kiri.  | ` C %= A ` serupa dengan operasi ` C = C % A `
+` <<= ` | Melakukan operasi GESER bit terhadap operan kiri sebanyak operan kanan, hasilnya disimpan dalam operan kiri  | ` C <<= 2 ` serupa dengan operasi ` C = C << 2 ` 
+` >>= ` | Melakukan operasi GESER kanan sebanyak operan kanan pada operan kiri, hasilnya disimpan dalam operan kiri,  | ` C >>= 2 ` serupa dengan operasi ` C = C >> 2 `
+` &= ` | Melakukan operasi AND hasilnya disimpan di operan kiri  | ` C &= 2 ` serupa dengan operasi ` C = C & 2 `
+` ^= ` | MElakukan operasi XOR hasilnya disimpan dalam operan kiri  | ` C ^= 2 ` seruap dengan operasi ` C = C ^ 2 '
+` |= ` | Melakukan operasi OR hasilnya disimpan dalam operan kiri. | ` C |= 2 ` serupa dengan ` C = C | 2 `
 
 Note: dalam baris terakhir pada tabel di atas ... operasi OR seharusnya digantikan dengan simbol ` | `
 
@@ -618,10 +618,10 @@ Terdapat beberapa operator spesial dalam bahasa C, antara lain adalah ` sizeof `
 
 Operator | Keterangan | Contoh 
 --- | --- | --- 
-**sizeof()** | Menghasilkan jumlah byte dalam memori untuk menyimpan variabel | ` sizeof(a) `, jika variabel ` a ` adalah integer, maka akan dihasilkan angka ` 4 `.
-**&** | Mengehasilkan alamt memori sebuah variabel. | ` &a; ` akan menghasilkan alamat memori variabel ' a a dalam memori 
-`* ` | Poiter pada sebuah variabel | ` *a;  ` menghasilkan sebuah variabel pointer a yang menunjuk pada sebuah tipe data tertentu, tipe data sesuai dengan dekalrasi variabel awal.
-**? :** | Ekspresi kondisional  | `(ekspresi)?X=1:X=3; Jika ekspresi benar maka ` X = 1 `, sebaliknya ` X = 3 `.
+` sizeof() ` | Menghasilkan jumlah byte dalam memori untuk menyimpan variabel | ` sizeof(a) `, jika variabel ` a ` adalah integer, maka akan dihasilkan angka ` 4 `.
+` & ` | Mengehasilkan alamt memori sebuah variabel. | ` &a; ` akan menghasilkan alamat memori variabel ' a a dalam memori 
+` * ` | Poiter pada sebuah variabel | ` *a;  ` menghasilkan sebuah variabel pointer a yang menunjuk pada sebuah tipe data tertentu, tipe data sesuai dengan dekalrasi variabel awal.
+` ? : ` | Ekspresi kondisional  | `(ekspresi)?X=1:X=3; ` Jika ekspresi benar maka ` X = 1 `, sebaliknya ` X = 3 `.
 
 Di bawah ini diberikan contoh program penggunaan operator spesial dan hasilnya:
 
@@ -668,23 +668,23 @@ Sebagai contoh statement berikut ` x=6+3*2; ` akan menghasilkan nilai ` 12 `, bu
 
 Berikut ini adalah daftar prioritas operator dalam bahasa C
 
-Kategori | Operator | Associativity 
+Kategori | Operator | Associativity 
 --- | --- | ---
-Postfix | ` () [] -> . ++ -- ` | Left to right 
+Postfix | ` () [] -> . ++ -- ` | Left to right 
 Unary | ` + - ! ~ ++ - - (type)* & sizeof ` | Right to left
-Multiplicative | ` * / %  ` | Left to right 
-Additive | ` + - ` | Left to right 
-Shift | ` << >> ` | Left to right 
-Relational | ` < <= > >= ` | Left to right 
-Equality | ` == != ` | Left to right 
-Bitwise AND | ` & ` | Left to right 
-Bitwise XOR | ` ^ ` | Left to right 
-Bitwise OR | ` | ` | Left to right 
-Logical AND | ` && ` | Left to right 
-Logical OR | ` ||  ` | Left to right 
-Conditional | ` ?: ` | Right to left 
-Assignment | ` = += -= *= /= %=>>= <<= &= ^= |= ` | Right to left 
-Comma | ` , ` |	Left to right 
+Multiplicative | ` * / %  ` | Left to right 
+Additive | ` + - ` | Left to right 
+Shift | ` << >> ` | Left to right 
+Relational | ` < <= > >= ` | Left to right 
+Equality | ` == != ` | Left to right 
+Bitwise AND | ` & ` | Left to right 
+Bitwise XOR | ` ^ ` | Left to right 
+Bitwise OR | ` | ` | Left to right 
+Logical AND | ` && ` | Left to right 
+Logical OR | ` ||  ` | Left to right 
+Conditional | ` ?: ` | Right to left 
+Assignment | ` = += -= *= /= %=>>= <<= &= ^= |= ` | Right to left 
+Comma | ` , ` |	Left to right 
 
 Di bawah ini adalah contoh program untuk menunjukkan beberapa kasus prioritas operator dalam bahasa C, dan hasilnya:
 
@@ -718,12 +718,3 @@ Hasil:
 	Value of (a + b) * (c / d) is  : 90
 	Value of a + (b * c) / d is  : 50
 	
-
-
-
-
-
-
-
-
-
