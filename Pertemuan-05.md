@@ -1,4 +1,4 @@
-# Tipe Data, Variabel, dan Konstanta
+# Tipe Data, Variabel, Konstanta dan Operator
 
 Pada dasarnya hanya tipe data angka BOOLEAN ('0' dan '1') yang dapat di proses atau dikenali oleh komputer. Namun demikian dalam Bahasa C telah dikembangakan beberapa jenis tipe data lain yang dapat di proses dalam program. Tipe data tersebut di bagi dalam tiga kelompok sebagai berikut:
 
@@ -283,6 +283,138 @@ Contoh konstanta menggunakan katakunci ` const `
 	}
 
 Dalam bahasa C, biasanya konstanta dibuat dengan huruf BESAR (CAPITAL)
+
+# Operator
+
+Operator adalah sebuah simbol untuk memerintahkan pada kompiler melakukan operasi matematika atau manipulasi logika. Terdapat banyak jenis operasi yang dapat digunakan dalam Bahasa C, antara lain:
+
+* Operator **Aritmatika** (Arithmetic operators)
+* Operator **Relasi/perbandingan** (Relational operators)
+* Operator **Logika** (Logical operators)
+* Operator **Bitwise** (Bitwise operators)
+* Operator **Assigment** (assigment operators) 
+* **Operator lainnya**
+
+## Operator Arithmetic
+
+Tabel berikut ini menunjukan semua simbol operator arithmetic yang terdapat dalam bahasa C.  Pada kolom paling kanan dianggap bahwa nilai ` A ` adalah ` 10 ` dan nilai ` B ` adalah ` 20 `.
+
+Operator | Keterangan | Contoh
+--- | --- | ---
+**+** | Menambahkan antara dua operan (variabel atau literal) | `A + B` menghasilkan `30`
+**-** | Mengurangi operan pertama dengan operan kedua | `A - B` menghasilkan `-10`
+* | Perkalian antara dua operan | `A * B` menghasilkan `200`
+**/** | Membagi sebuah (operan sebelum simbol `/`) atau numerator dengan de-numerator (operan setelah simbol `/`) | `B / A` menghasilkan `2`
+**%** | Operator modulus, menghasilkan sisa hasil bagi dua operan  | `B % A`  menghasilkan `0`
+**++** | Opeartor increments menambah sebuah operan dengan angka satu | `A++` menghasilkan ` 11 `
+**--** | Operator decrement mengurangi sebuah operan dengan angka 1 | ` A-- ` menghasilkan ` 9 `
+
+Berikut adalah contoh kode program untuk membantu memahami semua operator arithmetic yang tersedia dalam bahasa C.
+
+	#include <stdio.h>
+	
+	main()
+	{
+		int a = 21;
+		int b = 10;
+		int c ;
+		
+		c = a + b;
+		printf("Line 1 - Value of c is %d\n", c );
+		c = a - b;
+		printf("Line 2 - Value of c is %d\n", c );
+		c = a * b;
+		printf("Line 3 - Value of c is %d\n", c );
+		c = a / b;
+		printf("Line 4 - Value of c is %d\n", c );
+		c = a % b;
+		printf("Line 5 - Value of c is %d\n", c );
+		c = a++; 
+		printf("Line 6 - Value of c is %d\n", c );
+		c = a--; 
+		printf("Line 7 - Value of c is %d\n", c );
+		
+	}
+
+Jika dijalankan akan ditampilkan hasil sebagai berikut:
+
+	Line 1 - Value of c is 31
+	Line 2 - Value of c is 11
+	Line 3 - Value of c is 210
+	Line 4 - Value of c is 2
+	Line 5 - Value of c is 1
+	Line 6 - Value of c is 21
+	Line 7 - Value of c is 22
+
+## Relational Operator (Perbandingan)
+
+Tabel berikut ini berisi daftar semua operator Relational yang terdapat dalam bahasa C. Pada kolom paling kanan dianggap bahwa `A` bernilai  ` 10 ` dan ` B ` bernilai ` 20 `.
+
+Operator | Keterangan | Contoh
+--- | --- | --- 
+**==** | Membandingkan pakah kedua operan (Variabel atau literal) memiliki nilai yang sama  | `(A == B)` hasilnya ` false `.
+**!=** | Membandingkan apakah nilai kedua operan TIDAK SAMA | `(A != B)` hasilnya adalah ` true `.
+**>** | Membandingkan apakah operan kiri memiliki nilai lebih besar daripada operan kanan |  ` (A > B) ` hasilnya ` true `.
+**<** | Membandingkan apakah operan sebelah kiri memiliki nilai lebih kecil dibanding operan sebelah kanan |  ` (A < B) ` hasilnya adalah ` true `. 
+**>=** | Membandingkan apakah operan kiri LEBIH BESAR atau SAMA DENGAN operan kanan | ` (A >= B) ` hasilnya ` false `.
+**<=** | Membandignkan apakah operan kiri LEBIH KECIL atau SAMA DENGAN dibanding operan kanan | ` (A <= B) ` hasilnya adalah `true`.
+
+Di bawah ini diberikan contoh program menggunakan operator relational (perbandingan) dan hasilnya
+
+	#include <stdio.h>
+
+	main()
+	{
+		int a = 21;
+		int b = 10;
+		int c ;
+		
+		if( a == b )
+		{
+			printf("Line 1 - a SAMA DENGAN b\n" );
+		} else {
+			printf("Line 1 - a TIDAK SAMA DENGAN b\n" );
+		}
+		
+		if ( a < b )
+		{
+			printf("Line 2 - a LEBIH KECIL b\n" );
+		} else {
+			printf("Line 2 - a TIDAK LEBIH KECIL DARI b\n" );
+		}
+		
+		if ( a > b )
+		{
+			printf("Line 3 - a LEBIH BESAR b\n" );
+		} else {
+			printf("Line 3 - a TIDAK LEBIH BESAR DARI b\n" );
+		}
+		
+		/* Sekarang nilai untuk a dan b diubah*/
+		a = 5;
+		b = 20;
+		
+		if ( a <= b )
+		{
+			printf("Line 4 - a LEBIH KECIL atau SAMA DENGAN  b\n" );
+		}
+		if ( b >= a )
+		{
+			printf("Line 5 - b LEBIH BESAR atau SAMA DENGAN b\n" );
+		}
+	}
+
+
+Hasilnya: 
+
+	Line 1 - a TIDAK SAMA DENGAN b
+	Line 2 - a TIDAK LEBIH KECIL b
+	Line 3 - a LEBIH BESAR DARI b
+	Line 4 - a LEBIH KECIL atau SAMA DENGAN  b
+	Line 5 - b LEBIH BESAR atau SAMA DENGAN b
+
+
+
 
 
 
