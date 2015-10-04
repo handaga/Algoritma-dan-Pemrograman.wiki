@@ -1,6 +1,6 @@
 # Tipe Data, Variabel, Konstanta dan Operator
 
-Pada dasarnya hanya tipe data angka BOOLEAN ('0' dan '1') yang dapat di proses atau dikenali oleh komputer. Namun demikian dalam Bahasa C telah dikembangakan beberapa jenis tipe data lain yang dapat di proses dalam program. Tipe data tersebut di bagi dalam tiga kelompok sebagai berikut:
+Pada dasarnya hanya tipe data angka ` BOOLEAN ('0' dan '1') ` yang dapat di proses atau dikenali oleh komputer. Namun demikian dalam Bahasa C telah dikembangakan beberapa jenis tipe data lain yang dapat di proses dalam program. Tipe data tersebut di bagi dalam tiga kelompok sebagai berikut:
 
 No | Tipe data dan Keterangan 
 --- | ---
@@ -303,7 +303,7 @@ Operator | Keterangan | Contoh
 --- | --- | ---
 **+** | Menambahkan antara dua operan (variabel atau literal) | `A + B` menghasilkan `30`
 **-** | Mengurangi operan pertama dengan operan kedua | `A - B` menghasilkan `-10`
-* | Perkalian antara dua operan | `A * B` menghasilkan `200`
+` * `| Perkalian antara dua operan | `A * B` menghasilkan `200`
 **/** | Membagi sebuah (operan sebelum simbol `/`) atau numerator dengan de-numerator (operan setelah simbol `/`) | `B / A` menghasilkan `2`
 **%** | Operator modulus, menghasilkan sisa hasil bagi dua operan  | `B % A`  menghasilkan `0`
 **++** | Opeartor increments menambah sebuah operan dengan angka satu | `A++` menghasilkan ` 11 `
@@ -412,6 +412,281 @@ Hasilnya:
 	Line 3 - a LEBIH BESAR DARI b
 	Line 4 - a LEBIH KECIL atau SAMA DENGAN  b
 	Line 5 - b LEBIH BESAR atau SAMA DENGAN b
+
+## Operator Logical (perbandingan secara BINARY)
+
+Berikut ini adalah tabel yang berisi daftar semua operator logical yang terdapat dalam bahasa C: Pada kolom paling kanan dianggap bahwa ` A ` bernilai 10 dan ` B ` bernilai 20.
+
+Operator | Keterangan | Contoh
+--- | --- | --- 
+**&&** | Memanggil operator AND (&). Jika kedua operan tidak sama dengan NOL akan menghasilkan nilai ` true ` | ` (A && B) ` menghasilkan ` false `.
+**`||`** | Memanggil operator OR ( `|` ). Jika ada salah satu operan tidak sama dengan nol akan menghasilkan ` true `  |  ` (A || B) ` hasilnya ` true `. 
+**!** | Memanggil operator NOT. Hasilnya merupakan kebalikan dari nilai binary yang terdapat di belakang operator | ` !(A && B) ` menghasilkan ` false `.
+
+Berikut ini adalah contoh kode program dan hasilnya:
+
+	#include <stdio.h>
+	main()
+	{
+		int a = 5;
+		int b = 20;
+		int c ;
+		
+		if ( a && b )
+		{
+			printf("Line 1 - Hasilnya TRUE\n" );
+		}
+   
+		if ( a || b )
+		{
+			printf("Line 2 - Hasilnya TRUE\n" );
+		}
+   
+		/* lets change the value of  a and b */
+		a = 0;
+		b = 10;
+		
+		if ( a && b )
+		{
+			printf("Line 3 - Hasilnya TRUE\n" );
+		} else {
+			printf("Line 3 - Hasilnya FALSE\n" );
+		}
+		
+		if ( !(a && b) )
+		{
+			printf("Line 4 - Hasilnya TRUE\n" );
+		}
+	}
+
+Hasilnya:
+
+	Line 1 - Hasilnya TRUE
+	Line 2 - Hasilnya TRUE
+	Line 3 - Hasilnya FALSE
+	Line 4 - Hasilnya TRUE
+
+
+## Operator Bitwise (operasi dalam bilangan biner)
+
+Bitwise operator digunakan dalam bilangan biner dan beroperasi secara bit (angka terkecil dalam bilangan biner) demi bit. Tabel kebenaran (tabel operasi) dari tiga operator bitwise, `& (AND)`, `| (OR)` dan `^ (XOR)`, ` ~ (NOT) ` adalah sebagai berikut:
+
+Tabel kebenaran operasi logika
+
+p | q | p & q | p OR q | p ^ q
+--- | --- | --- | --- | ---
+0 | 0 | 0 | 0 | 0
+0 | 1 | 0 | 1 | 1
+1 | 1 | 1 | 1 | 0
+1 | 0 | 0 | 1 | 1
+
+dengan menganggap bahwa variabel  ` A = 60 ` dan ` B = 9 `, maka dalam bentuk bilangan biner akan berupa angka biner sebagai berikut:
+
+	A = 0011 1100
+	B = 0000 1001
+	-----------------
+	A&B = 0000 1000
+	A|B = 0011 1101
+	A^B = 0011 0101
+	~A  = 1100 0011
+
+Tabel berikut ini adalah daftar semua operator Bitwise dalam bahasa C. Pada kolom paling kanan dianggap bahwa ` A ` bernilai 60 dan ` B ` bernilai 13. Simbol untuk operasi ` OR ` adalah ` | `.
+
+Operator | Keterangan | Contoh 
+--- | --- | ---
+**&** | melakukan operasi AND | ` (A & B) ` menghasilkan ` 12 ` dalam biner ` 0000 1100 `
+**`|`** | Melakukan operasi OR. | ` (A|B) ` menghasilkan ` 61 ` dalam biner ` 0011 1101 `
+**^** | Melkaukan operasi XOR  | ` (A ^ B) ` menghasilkan ` 49 ` dalam biner ` 0011 0001 `
+**~** | Melkaukan operasi NOT  | ` (~A ) ` menghasilkan ` -61 ` dalam biner ` 1100 0011 `.
+**<<** | Melakukan operasi GESER / SHIFT ke kiri sebanyak angka yang ditunjukan oleh operan kanan  | ` A << 2 ` menghasilkan ` 240 ` dalam biner ` 1111 0000 `
+**>>** | Melakukan operasi GESER ke kanan sebanyak angka yang ditunjukan oleh operan kanan |  ` A >> 2 ` menghasilkan ` 15 ` dalam biner ` 0000 1111 `
+
+Dibawah oini adalah contoh program dan hasilnya:
+
+	#include <stdio.h>
+	
+	main()
+	{
+		unsigned int a = 60;	/* 60 = 0011 1100 */
+		unsigned int b = 13;	/* 13 = 0000 1101 */
+		int c = 0;
+		
+		c = a & b;       /* 12 = 0000 1100 */ 
+		printf("Line 1 - Value of c is %d\n", c );
+		c = a | b;       /* 61 = 0011 1101 */
+		printf("Line 2 - Value of c is %d\n", c );
+		c = a ^ b;       /* 49 = 0011 0001 */
+		printf("Line 3 - Value of c is %d\n", c );
+		c = ~a;          /*-61 = 1100 0011 */
+		printf("Line 4 - Value of c is %d\n", c );
+		c = a << 2;     /* 240 = 1111 0000 */
+		printf("Line 5 - Value of c is %d\n", c );
+		c = a >> 2;     /* 15 = 0000 1111 */
+		printf("Line 6 - Value of c is %d\n", c );
+	}
+
+Hasilnya:
+
+	Line 1 - Value of c is 12
+	Line 2 - Value of c is 61
+	Line 3 - Value of c is 49
+	Line 4 - Value of c is -61
+	Line 5 - Value of c is 240
+	Line 6 - Value of c is 15
+
+## Operator Assigment
+
+Tabel berikut berisi semua daftar operator assignment dalam bahasa C
+
+Operator | Keterangan | Example
+--- | --- | --- 
+**=** | Operator assigment sederhana, memasukan nilai ke variabel yang terletak di sebelah kiri operator | ` C = A + B ` menghasilkan nilai `A + B` disimpan dalam ` C `.
+**+=** | Menambahkan nilai operan kiri (variabel) dengan operan kanan, dan hasilnya disimpan pada operan kiri.  | ` C += A ` sama dengan operasi ` C = C + A `.
+**-=** | Mengurangi operan kiri dengan operan kanan, hasilknya diismpan dalam operan kiri | ` C -= A ` serupa dengan oeprasi ` C = C - A `.
+` *= ` | Mengalikan operan kiri dengan operan kanan, hasilnya disimpan dalam operan kiri,  | ` C *= A ` seruap dengan operasi ` C = C * A `
+**/=** | Membagi operan kiri dengan operan kanan, hasilnya disimpan dalam operan kiri | ` C /= A ` serupa dengan operasi ` C = C / A `.
+**%=** | Melakukan operasi modulus antara operan kiri dan operan kanan, hasilnya disimpan dalam operan kiri.  | ` C %= A ` serupa dengan operasi ` C = C % A `
+**<<=** | Melakukan operasi GESER bit terhadap operan kiri sebanyak operan kanan, hasilnya disimpan dalam operan kiri  | ` C <<= 2 ` serupa dengan operasi ` C = C << 2 ` 
+**>>=** | Melakukan operasi GESER kanan sebanyak operan kanan pada operan kiri, hasilnya disimpan dalam operan kiri,  | ` C >>= 2 ` serupa dengan operasi ` C = C >> 2 `
+**&=** | Melakukan operasi AND hasilnya disimpan di operan kiri  | ` C &= 2 ` serupa dengan operasi ` C = C & 2 `
+**^=** | MElakukan operasi XOR hasilnya disimpan dalam operan kiri  | ` C ^= 2 ` seruap dengan operasi ` C = C ^ 2 '
+**`|=`** | Melakukan operasi OR hasilnya disimpan dalam operan kiri. | ` C |= 2 ` serupa dengan ` C = C | 2 `
+
+Note: dalam baris terakhir pada tabel di atas ... operasi OR seharusnya digantikan dengan simbol ` | `
+
+Di bawah ini adalah contoh program penggunakan operator assigment dan hasilnya:
+
+	#include <stdio.h>
+	main()
+	{
+		int a = 21;
+		int c ;
+		
+		c =  a;
+		printf("Line 1 - =  Operator Example, Value of c = %d\n", c );
+		
+		c +=  a;
+		printf("Line 2 - += Operator Example, Value of c = %d\n", c );
+		
+		c -=  a;
+		printf("Line 3 - -= Operator Example, Value of c = %d\n", c );
+		
+		c *=  a;
+		printf("Line 4 - *= Operator Example, Value of c = %d\n", c );
+		
+		c /=  a;
+		printf("Line 5 - /= Operator Example, Value of c = %d\n", c );
+		
+		c  = 200;
+		c %=  a;
+		printf("Line 6 - %= Operator Example, Value of c = %d\n", c );
+		
+		c <<=  2;
+		printf("Line 7 - <<= Operator Example, Value of c = %d\n", c );
+		
+		c >>=  2;
+		printf("Line 8 - >>= Operator Example, Value of c = %d\n", c );
+		
+		c &=  2;
+		printf("Line 9 - &= Operator Example, Value of c = %d\n", c );
+		
+		c ^=  2;
+		printf("Line 10 - ^= Operator Example, Value of c = %d\n", c );
+		
+		c |=  2;
+		printf("Line 11 - |= Operator Example, Value of c = %d\n", c );
+	}
+
+
+Hasilnya:
+
+	Line 1 - =  Operator Example, Value of c = 21
+	Line 2 - += Operator Example, Value of c = 42
+	Line 3 - -= Operator Example, Value of c = 21
+	Line 4 - *= Operator Example, Value of c = 441
+	Line 5 - /= Operator Example, Value of c = 21
+	Line 6 - %= Operator Example, Value of c = 11
+	Line 7 - <<= Operator Example, Value of c = 44
+	Line 8 - >>= Operator Example, Value of c = 11
+	Line 9 - &= Operator Example, Value of c = 2
+	Line 10 - ^= Operator Example, Value of c = 0
+	Line 11 - |= Operator Example, Value of c = 2
+
+## Operator lainnya (sizeof & ternary)
+
+Terdapat beberapa operator spesial dalam bahasa C, antara lain adalah ` sizeof ` dan  ` ? `, daftar selengkapnya terdapat dalam tabel berikut ini:
+
+Operator | Keterangan | Contoh 
+--- | --- | --- 
+**sizeof()** | Menghasilkan jumlah byte dalam memori untuk menyimpan variabel | ` sizeof(a) `, jika variabel ` a ` adalah integer, maka akan dihasilkan angka ` 4 `.
+**&** | Mengehasilkan alamt memori sebuah variabel. | ` &a; ` akan menghasilkan alamat memori variabel ' a a dalam memori 
+`* ` | Poiter pada sebuah variabel | ` *a;  ` menghasilkan sebuah variabel pointer a yang menunjuk pada sebuah tipe data tertentu, tipe data sesuai dengan dekalrasi variabel awal.
+**? :** | Ekspresi kondisional  | `(ekspresi)?X=1:X=3; Jika ekspresi benar maka ` X = 1 `, sebaliknya ` X = 3 `.
+
+Di bawah ini diberikan contoh program penggunaan operator spesial dan hasilnya:
+
+	#include <stdio.h>
+	
+	main()
+	{
+		int a = 4;
+		short b;
+		double c;
+		int* ptr;
+		
+		/* example of sizeof operator */
+		printf("Line 1 - Size of variable a = %d\n", sizeof(a) );
+		printf("Line 2 - Size of variable b = %d\n", sizeof(b) );
+		printf("Line 3 - Size of variable c= %d\n", sizeof(c) );
+		
+		/* example of & and * operators */
+		ptr = &a;	/* 'ptr' now contains the address of 'a'*/
+		printf("value of a is  %d\n", a);
+		printf("*ptr is %d.\n", *ptr);
+		
+		/* example of ternary operator */
+		a = 10;
+		b = (a == 1) ? 20: 30;
+		printf( "Value of b is %d\n", b );
+		
+		b = (a == 10) ? 20: 30;
+		printf( "Value of b is %d\n", b );
+	}
+	
+Hasilnya:
+
+	value of a is  4
+	*ptr is 4.
+	Value of b is 30
+	Value of b is 20
+
+## Urutan prioritas eksekusi (Presedence) operator 
+
+Operator precedence menentukan bagaimana sebuah ekspresi dievaluasi. Operator-operator tertentu memiliki prioritas tinggi dibanding yang lain. Sebagai contoh, operator perkalian ` (*) ` memiliki prioritas lebih tinggi dibanding ` + `. 
+
+Sebagai contoh statement berikut ` x=6+3*2; ` akan menghasilkan nilai ` 12 `, bukan ` 18 `, karena operator ` * ` memiliki prioritas lebih tinggi dibanding operator ` + `, sehingga pertama akan dilakukan perkalian ` 3*2 ` dan hasilknya akan di tambah dengan ` 6 `.
+
+Berikut ini adalah daftar prioritas operator dalam bahasa C
+
+Kategori | Operator | Associativity 
+--- | --- | ---
+Postfix | ` () [] -> . ++ -- ` | Left to right 
+Unary | ` + - ! ~ ++ - - (type)* & sizeof ` | Right to left
+Multiplicative | ` * / %  ` | Left to right 
+Additive | ` + - ` | Left to right 
+Shift | ` << >> ` | Left to right 
+Relational | ` < <= > >= ` | Left to right 
+Equality | ` == != ` | Left to right 
+Bitwise AND | ` & ` | Left to right 
+Bitwise XOR | ` ^ ` | Left to right 
+Bitwise OR | ` | ` | Left to right 
+Logical AND | ` && ` | Left to right 
+Logical OR | ` ||  ` | Left to right 
+Conditional | ` ?: ` | Right to left 
+Assignment | ` = += -= *= /= %=>>= <<= &= ^= |= ` | Right to left 
+Comma | ` , ` |	Left to right 
+
+
 
 
 
